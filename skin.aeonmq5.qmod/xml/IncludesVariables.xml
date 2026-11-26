@@ -13,7 +13,7 @@
 <includes>
 	<!-- ################################################ Value/General ################################################ -->
 	<variable name="SkinVersion">
-		<value>15.10.1 Qmod[COLOR=80FFFFFF] | [/COLOR]2026-11-28</value>
+		<value>15.10.2 Qmod[COLOR=80FFFFFF] | [/COLOR]2026-TBD</value>
 	</variable>
 	<variable name="Sub_GoTo">
 		<value condition="String.IsEqual(Container(9000).ListItem.Property(subid),movies)">6001</value>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.aeonmq5.qmod" name="Aeon MQ 5 Qmod" provider-name="MarcosQui / scott967" version="15.10.1">
+<addon id="skin.aeonmq5.qmod" name="Aeon MQ 5 Qmod" provider-name="MarcosQui / scott967" version="15.10.2">
 	<requires>
 		<import addon="xbmc.gui" version="5.18.0" />
 		<import addon="script.artistslideshow" version="4.2.0" />
@@ -67,7 +67,7 @@
 			<icon>resources/icon.png</icon>
 			<fanart>resources/fanart.jpg</fanart>
 		</assets>
-		<news>[B][COLOR=FFFF8C00]BUILD 15.10.1 - Release build for Kodi Q 23[/COLOR][/B]
+		<news>[B][COLOR=FFFF8C00]BUILD 15.10.2 - Release build for Kodi Q 23[/COLOR][/B]
 This is a MOD of Aeon MQ5 by user scott967.  Compatible with Kodi Piers release 22 RC2 and later. 
 Supports SkinInfo Service v2  New capabiity allows skin to dislay widgets for movie actors.
 		</news>
