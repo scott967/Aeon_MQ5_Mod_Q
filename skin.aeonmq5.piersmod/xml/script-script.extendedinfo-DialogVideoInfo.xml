@@ -2,7 +2,7 @@
 <!-- Matrix 11.3.0 -->
 <!-- Nexus 12.3.0/12.5.0 -->
 <!-- Nexus2 12.5.0 -->
-<!-- Piersmod 13.7.0 /14.8.1 -->
+<!-- Piers 13.7.0 /14.8.1 -->
 <window>
 	<defaultcontrol always="true">4000</defaultcontrol>
 	<controls>
