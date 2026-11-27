@@ -114,12 +114,12 @@
 					<control type="image">
 						<!-- Aspect -->
 						<include>FlagImage</include>
-						<texture>$INFO[ListItem.VideoAspect,flags/aspectratio/,.png]</texture>
-						<visible>!String.IsEmpty(ListItem.VideoAspect)</visible>
+						<texture>$VAR[ListItemAspectVar]</texture>
+						<visible>!String.IsEmpty($VAR[ListItemAspectVar])</visible>
 					</control>
 					<control type="image">
 						<include>FlagSeparator</include>
-						<visible>!String.IsEmpty(ListItem.VideoAspect)</visible>
+						<visible>!String.IsEmpty($VAR[ListItemAspectVar])</visible>
 					</control>
 					<control type="image">
 						<!-- Audio Codec -->

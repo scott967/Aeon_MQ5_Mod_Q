@@ -5934,6 +5934,11 @@
 		<value condition="Window.IsActive(fullscreenvideo) + !StringIsEmpty(Player.Process(subtitledecoder))">$INFO[Player.Process(subtitledecoder)]</value>
 		<value condition="Window.IsActive(fullscreenvideo)">$LOCALIZE[21602]</value>
 	</variable>
+	<variable name="ListItemAspectVar">
+		<value condition="!String.IsEmpty(ListItem.ContentAspect)">$INFO[ListItem.ContentAspect,flags/aspectratio/,.png]</value>
+		<value condition="!String.IsEmpty(ListItem.VideoAspect)">$INFO[ListItem.VideoAspect,flags/aspectratio/,.png]</value>
+		<value></value>
+	</variable>
 	<expression name="SeekBarTime">
 		[Player.HasPerformedSeek(1) + Skin.HasSetting(seek_time_1)] |
 		[Player.HasPerformedSeek(2) + Skin.HasSetting(seek_time_2)] | 
