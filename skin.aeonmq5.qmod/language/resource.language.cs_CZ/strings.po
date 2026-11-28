@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -119,7 +119,7 @@
 # Jan Slaby <khostri@centrum.cz>, 2013-2014
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-29 18:10+0000\n"
@@ -146,9 +146,9 @@ msgstr "Tradiční Aeon MQ dosáhl páté edice.[CR]Zrevidovaný, snadno použit
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "Motiv Aeon MQ 5 dělá vaše XBMC pohlednějším, jeho užití je záležitostí osobní volby."
+msgstr "Motiv Aeon MQ 5 dělá vaše Kodi pohlednějším, jeho užití je záležitostí osobní volby."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1240,7 +1240,7 @@ msgstr ""
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
 msgstr ""
 
 msgctxt "#31260"
@@ -1740,8 +1740,8 @@ msgid ""
 msgstr "NASTAVTE SVŮJ SYSTÉM PRO NEJLEPŠÍ KVALITU OBRAZU.[CR]ZVOLTE BARVU A POZICI TITULKŮ."
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC ZOBRAZUJE A PŘEHRÁVÁ VAŠÍ HUDBU"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi ZOBRAZUJE A PŘEHRÁVÁ VAŠÍ HUDBU"
 
 msgctxt "#31381"
 msgid ""
@@ -1779,14 +1779,14 @@ msgid ""
 msgstr "SLUNEČNO NEBO DEŠTIVO?VYBERTE SI 3 MĚSTA A SLEDUJTE ŽIVOU PŘEDPOVĚĎ (ZDROJ WEATHER.COM).[CR]NAVÍC SI MŮŽETE SVOLIT MEZI IMPERIÁLNÍMI NEBO METRICKÝMI JEDNOTKAMI."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "PŘÍDAVKY PRO XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "PŘÍDAVKY PRO Kodi"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "PRO MAXIMÁLNÍ UŽITEK Z XBMC ZÍSKEJTE A SPRAVUJTE DOPLŇKY.[CR]FILMOVÉ A HUDEBNÍ DOPLŇKY A SCRAPERY S AUTOMATICKÝMI AKTUALIZACEMI."
+msgstr "PRO MAXIMÁLNÍ UŽITEK Z Kodi ZÍSKEJTE A SPRAVUJTE DOPLŇKY.[CR]FILMOVÉ A HUDEBNÍ DOPLŇKY A SCRAPERY S AUTOMATICKÝMI AKTUALIZACEMI."
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1794,9 +1794,9 @@ msgstr "NASTAVENÍ PŘEHRÁVÁNÍ"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "KALIBRACE OBRAZU A VOLBY ZVUKU.[CR]XBMC POSKYTUJE MAXIMÁLNÍ KVALITU ZVUKU A OBRAZU."
+msgstr "KALIBRACE OBRAZU A VOLBY ZVUKU.[CR]Kodi POSKYTUJE MAXIMÁLNÍ KVALITU ZVUKU A OBRAZU."
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1805,8 +1805,8 @@ msgstr "SPRÁVA DAT"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "IDEÁLNÍM ZPŮSOBEM PRO ULOŽENÍ SBÍRKY JSOU VYSOKOKAPACITNÍ PŘENOSNÉ PEVNÉ DISKY.[CR]XBMC UMOŽŇUJE SPRAVOVAT TISÍCE POLOŽEK Z RŮZNÝCH ZDROJŮ."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "IDEÁLNÍM ZPŮSOBEM PRO ULOŽENÍ SBÍRKY JSOU VYSOKOKAPACITNÍ PŘENOSNÉ PEVNÉ DISKY.[CR]Kodi UMOŽŇUJE SPRAVOVAT TISÍCE POLOŽEK Z RŮZNÝCH ZDROJŮ."
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

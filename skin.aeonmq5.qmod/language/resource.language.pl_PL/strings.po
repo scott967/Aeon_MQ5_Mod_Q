@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -122,7 +122,7 @@
 # Wanilton Campos <>, 2012
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-02-05 01:26+0000\n"
@@ -149,9 +149,9 @@ msgstr "Tradycyjny Aeon MQ doczekał się piątej edycji.[CR]Przebudowany, łatw
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "Skóra Aeon MQ 5 to uzupełnienie upiększające XBMC, a jego używanie jest kwestią osobistego wyboru."
+msgstr "Skóra Aeon MQ 5 to uzupełnienie upiększające Kodi, a jego używanie jest kwestią osobistego wyboru."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1243,8 +1243,8 @@ msgstr "Ta funkcja odtwarza tylko najważniejsze dostosowania takiej, jak kolory
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
-msgstr "CHCESZ WIEDZIEĆ JAK UZYSKAĆ LUB JAK STWORZYĆ PAKIET PUDEŁEK? ODWIEDŹ FORUM:\n[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
+msgstr "CHCESZ WIEDZIEĆ JAK UZYSKAĆ LUB JAK STWORZYĆ PAKIET PUDEŁEK? ODWIEDŹ FORUM:\n[CR]http://forum.Kodi.org/"
 
 msgctxt "#31260"
 msgid "FOLDER CONTAINS:"
@@ -1743,8 +1743,8 @@ msgid ""
 msgstr "DOPASUJ SWÓJ SYSTEM, ABY UZYSKAĆ NAJLEPSZĄ JAKOŚĆ OBRAZU.[CR] WYBIERZ KOLOR I POZYCJĘ NAPISÓW."
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC PORZĄDKUJE I ODTWARZA TWOJĄ MUZYKĘ"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi PORZĄDKUJE I ODTWARZA TWOJĄ MUZYKĘ"
 
 msgctxt "#31381"
 msgid ""
@@ -1782,14 +1782,14 @@ msgid ""
 msgstr "SŁONECZNIE CZY DESZCZOWO? PROGNOZA NA ŻYWO DLA TRZECH WYBRANYCH MIAST, DZIĘKI WEATHER.COM.[CR]MOŻLIWOŚĆ WYBORU MIĘDZY METRYCZNYM I IMPERIALNYM SYSTEMEM MIAR."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "DODATKI DO XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "DODATKI DO Kodi"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "POBIERZ I ZARZĄDZAJ DODATKAMI, ABY MAKSYMALNIE WYKORZYSTAĆ POTENCJAŁ XBMC.[CR]EKSTRAKTORY FILMOWE I MUZYCZNE ORAZ WTYCZKI Z AUTOMATYCZNĄ AKTUALIZACJĄ."
+msgstr "POBIERZ I ZARZĄDZAJ DODATKAMI, ABY MAKSYMALNIE WYKORZYSTAĆ POTENCJAŁ Kodi.[CR]EKSTRAKTORY FILMOWE I MUZYCZNE ORAZ WTYCZKI Z AUTOMATYCZNĄ AKTUALIZACJĄ."
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1797,9 +1797,9 @@ msgstr "OPCJE ODTWARZANIA"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "KALIBRACJA OBRAZU ORAZ KONFIGURACJA WYJŚCIA DŹWIĘKOWEGO.[CR]XBMC DOSTARCZA MAKSYMALNĄ JAKOŚĆ DŹWIĘKU I OBRAZU."
+msgstr "KALIBRACJA OBRAZU ORAZ KONFIGURACJA WYJŚCIA DŹWIĘKOWEGO.[CR]Kodi DOSTARCZA MAKSYMALNĄ JAKOŚĆ DŹWIĘKU I OBRAZU."
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1808,8 +1808,8 @@ msgstr "ZARZĄDZANIE DANYMI"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "PRZENOŚNE DYSKI TWARDE O DUŻEJ POJEMNOŚCI STANOWIĄ IDEALNE ROZWIĄZANIE DLA PRZECHOWYWANIA BIBLIOTEKI.[CR]XBMC MOŻE ZARZĄDZAĆ TYSIĄCAMI PLIKÓW Z RÓŻNYCH ŹRÓDEŁ."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "PRZENOŚNE DYSKI TWARDE O DUŻEJ POJEMNOŚCI STANOWIĄ IDEALNE ROZWIĄZANIE DLA PRZECHOWYWANIA BIBLIOTEKI.[CR]Kodi MOŻE ZARZĄDZAĆ TYSIĄCAMI PLIKÓW Z RÓŻNYCH ŹRÓDEŁ."
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

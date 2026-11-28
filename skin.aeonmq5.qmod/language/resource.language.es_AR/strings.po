@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -120,10 +120,10 @@
 # terratec <terratec2k4@gmail.com>, 2013
 # toniusco <toniusco@yahoo.es>, 2013
 # Wanilton Campos <>, 2013
-# xbmcero <xbmcspain@gmail.com>, 2013
+# Kodiero <Kodispain@gmail.com>, 2013
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-29 18:10+0000\n"
@@ -150,9 +150,9 @@ msgstr "El tradicional Aeon MQ llega a su quinta edición. [CR] reformulada, muy
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "La Skin Aeon MQ 5 es un complemento para hacer su XBMC mas bonito, Su uso es una cuestión de elección personal"
+msgstr "La Skin Aeon MQ 5 es un complemento para hacer su Kodi mas bonito, Su uso es una cuestión de elección personal"
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1244,7 +1244,7 @@ msgstr "Esta opción recrea solo los más importantes ajustes como colores, defi
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
 msgstr ""
 
 msgctxt "#31260"
@@ -1744,8 +1744,8 @@ msgid ""
 msgstr "AJUSTA TU SISTEMA PARA OBTENER LA MEJOR CALIDAD DE IMAGEN. [CR] SELECCIONA EL COLOR Y LA POSICIÓN DE LOS SUBTITULOS"
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC LISTA Y REPRODUCE TU MÚSICA"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi LISTA Y REPRODUCE TU MÚSICA"
 
 msgctxt "#31381"
 msgid ""
@@ -1783,14 +1783,14 @@ msgid ""
 msgstr "SOLEADO O LLUVIOSO? ESCOJE TRES CIUDADES Y OBTÉN SU PRONOSTICO EN VIVO, CORTESÍA DE WEATHER.COM.[CR]EN ADICIÓN A LAS CIUDADES TAMBIÉN PUEDES ELEGIR ENTRE SISTEMA IMPERIAL O METRICO"
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "SUPLEMENTOS PARA XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "SUPLEMENTOS PARA Kodi"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "OBTÉN Y ADMINISTRA ADD-ONS PARA SACAR EL MÁXIMO PARTIDO DE XBMC.[CR]SCRAPERS DE PELICULAS  MÚSICA Y PLUGINS CON ACTUALIZACIONES AUTOMÁTICAS. "
+msgstr "OBTÉN Y ADMINISTRA ADD-ONS PARA SACAR EL MÁXIMO PARTIDO DE Kodi.[CR]SCRAPERS DE PELICULAS  MÚSICA Y PLUGINS CON ACTUALIZACIONES AUTOMÁTICAS. "
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1798,9 +1798,9 @@ msgstr "AJUSTES DE REPRODUCCION"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "CALIBRACIÓN DE IMAGEN Y SELECCION DE AUDIO-[CR]XBMC PROVEE MÁXIMA CALIDAD DE AUDIO Y VIDEO. "
+msgstr "CALIBRACIÓN DE IMAGEN Y SELECCION DE AUDIO-[CR]Kodi PROVEE MÁXIMA CALIDAD DE AUDIO Y VIDEO. "
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1809,8 +1809,8 @@ msgstr "ADMINISTRACIÓN DE DATOS"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "UNIDADES REMOVIBLES  DE ALTA CAPACIDAD SON IDEALES PARA ALMACENAR TU COLECCIÓN.[CR]XBMC PUEDE MANEJAR MILES DE ARCHIVOS DE DIFERENTES FUENTES."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "UNIDADES REMOVIBLES  DE ALTA CAPACIDAD SON IDEALES PARA ALMACENAR TU COLECCIÓN.[CR]Kodi PUEDE MANEJAR MILES DE ARCHIVOS DE DIFERENTES FUENTES."
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

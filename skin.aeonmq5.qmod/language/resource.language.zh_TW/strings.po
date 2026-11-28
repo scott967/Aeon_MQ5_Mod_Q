@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -122,7 +122,7 @@
 # yvesyang <yvesyang@gmail.com>, 2013
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-29 18:10+0000\n"
@@ -149,9 +149,9 @@ msgstr "Aeon MQ 推出第五版了。[CR]重新構建，使用簡單，用新代
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "Aeon MQ 5 使你的 XBMC 更美觀，隨你所好使用它吧。"
+msgstr "Aeon MQ 5 使你的 Kodi 更美觀，隨你所好使用它吧。"
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1243,7 +1243,7 @@ msgstr ""
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
 msgstr ""
 
 msgctxt "#31260"
@@ -1743,8 +1743,8 @@ msgid ""
 msgstr "調整你的系統配置以獲得最佳的圖像質量。[CR]選擇字幕的顏色或位置。"
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC列出並播放你的音樂"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi列出並播放你的音樂"
 
 msgctxt "#31381"
 msgid ""
@@ -1782,14 +1782,14 @@ msgid ""
 msgstr "晴還是雨？選擇三個城市並從WEATHER.COM獲取實時預報。[CR]除了選擇城市，你還可以選擇英制或公制單位。"
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "增強XBMC功能"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "增強Kodi功能"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "獲得和管理增強XBMC功能的插件。[CR]自動更新電影和音樂刮削器及插件。"
+msgstr "獲得和管理增強Kodi功能的插件。[CR]自動更新電影和音樂刮削器及插件。"
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1797,9 +1797,9 @@ msgstr "播放設置"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "圖像調校和音頻選擇。[CR]XBMC提供最高質量的音頻和視頻。"
+msgstr "圖像調校和音頻選擇。[CR]Kodi提供最高質量的音頻和視頻。"
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1808,8 +1808,8 @@ msgstr "資料管理"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "高性能移動硬盤是保存收藏的理想存儲器。[CR]XBMC能夠管理不同來源的成千上萬的文件。"
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "高性能移動硬盤是保存收藏的理想存儲器。[CR]Kodi能夠管理不同來源的成千上萬的文件。"
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

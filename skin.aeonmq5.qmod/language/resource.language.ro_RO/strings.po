@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -118,7 +118,7 @@
 # sergiocos <sergiu.dumitru@gmail.com>, 2013
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-29 18:10+0000\n"
@@ -145,9 +145,9 @@ msgstr ""
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "Aeon MQ 5 e un addon ce schimbă înfăţişarea XBMC, acesta devenind mai aspectuos şi mai uşor de folosit."
+msgstr "Aeon MQ 5 e un addon ce schimbă înfăţişarea Kodi, acesta devenind mai aspectuos şi mai uşor de folosit."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1239,7 +1239,7 @@ msgstr ""
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
 msgstr ""
 
 msgctxt "#31260"
@@ -1739,7 +1739,7 @@ msgid ""
 msgstr ""
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
 msgstr ""
 
 msgctxt "#31381"
@@ -1778,7 +1778,7 @@ msgid ""
 msgstr ""
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
 msgstr ""
 
 msgctxt "#31389"
@@ -1793,7 +1793,7 @@ msgstr ""
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
 msgstr ""
 
@@ -1804,7 +1804,7 @@ msgstr ""
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
 msgstr ""
 
 msgctxt "#31394"

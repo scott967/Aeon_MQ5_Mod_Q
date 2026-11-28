@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -118,7 +118,7 @@
 # devilshura <devilshura@gmail.com>, 2013-2014
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-02-01 09:18+0000\n"
@@ -145,9 +145,9 @@ msgstr "จากแบบตั้งเดิมของ Aeon MQ ได้ม
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "สกิน Aeon MQ 5 คือส่วนเติมเต็มที่จะทำให้ XBMC ของคุณสวยงาม, ในการใช้งานนั้น ขึ้นกับทางเลือกส่วนบุคคล."
+msgstr "สกิน Aeon MQ 5 คือส่วนเติมเต็มที่จะทำให้ Kodi ของคุณสวยงาม, ในการใช้งานนั้น ขึ้นกับทางเลือกส่วนบุคคล."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1239,8 +1239,8 @@ msgstr "ตัวเลือกนี้จะสร้างใหม่เฉ
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
-msgstr "ต้องการที่จะทราบ วิธีการนำมาใช้ หรือ วิธีในการสร้างชุดของกล่องใส่สื่อ แวะชม:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
+msgstr "ต้องการที่จะทราบ วิธีการนำมาใช้ หรือ วิธีในการสร้างชุดของกล่องใส่สื่อ แวะชม:[CR]http://forum.Kodi.org/"
 
 msgctxt "#31260"
 msgid "FOLDER CONTAINS:"
@@ -1739,8 +1739,8 @@ msgid ""
 msgstr "ปรับแต่งระบบของคุณให้เหมาะสม เพื่อให้ได้คุณภาพของรูปที่ดีที่สุด. [CR] เลือกสีหรือตำแหน่งของคำบรรยาย."
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMCจัดแสดงรายการและเล่นเพลงของคุณ"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodiจัดแสดงรายการและเล่นเพลงของคุณ"
 
 msgctxt "#31381"
 msgid ""
@@ -1778,8 +1778,8 @@ msgid ""
 msgstr "อากาศแจ่มใส หรือฝนตก? เลือกสามเมืองและพยากรณ์ที่พวกเขาอาศัยอยู่โดยอ้างอิงจาก WEATHER.COM [CR] นอกเหนือไปจากเมืองคุณยังสามารถเลือกจากเมืองหลักหรือระบบตัวชี้วัด"
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "สนับสนุนสำหรับ XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "สนับสนุนสำหรับ Kodi"
 
 msgctxt "#31389"
 msgid ""
@@ -1793,9 +1793,9 @@ msgstr "ตั้งค่าการเล่น"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "ปรับเทียบภาพและตัวเลือกเสียง.[CR]XBMC ให้คุณภาพสูงสุดสำหรับเสียงและวิดีโอ"
+msgstr "ปรับเทียบภาพและตัวเลือกเสียง.[CR]Kodi ให้คุณภาพสูงสุดสำหรับเสียงและวิดีโอ"
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1804,8 +1804,8 @@ msgstr "การจัดการข้อมูล"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "ฮาร์ดไดรฟ์ ความจุสูงแบบถอดได้เหมาะสำหรับเก็บรักษาการสะสม [CR] XBMC สามารถจัดการหลายพันไฟล์ในแหล่งที่หลากหลาย"
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "ฮาร์ดไดรฟ์ ความจุสูงแบบถอดได้เหมาะสำหรับเก็บรักษาการสะสม [CR] Kodi สามารถจัดการหลายพันไฟล์ในแหล่งที่หลากหลาย"
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -130,7 +130,7 @@
 # zawaponga <kaya_g89@hotmail.com>, 2013
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-29 18:10+0000\n"
@@ -157,9 +157,9 @@ msgstr ""
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "Aeon MQ 5 ist ein Kompliment für XBMC, da es XBMC viel schöner macht. Ob Sie es benutzen möchten liegt ganz an Ihnen."
+msgstr "Aeon MQ 5 ist ein Kompliment für Kodi, da es Kodi viel schöner macht. Ob Sie es benutzen möchten liegt ganz an Ihnen."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1251,7 +1251,7 @@ msgstr ""
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
 msgstr ""
 
 msgctxt "#31260"
@@ -1751,8 +1751,8 @@ msgid ""
 msgstr "PASSE DEIN SYSTEM AN, UM DIE BESETE BILDQUALITÄT ZU EREICHEN.[CR] WÄHLE DIE FARBE ODER POSITION VON UNTERTITELN."
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC LISTET DEINE MUSIK AUF UND SPIELT SIE AB"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi LISTET DEINE MUSIK AUF UND SPIELT SIE AB"
 
 msgctxt "#31381"
 msgid ""
@@ -1790,8 +1790,8 @@ msgid ""
 msgstr "SONNIG ODER DOCH REGNERISCH? WÄHLE DREI STÄDTE AUS UND SCHAU NACH, WIE DIE WETTERVORHERSAGE DORT IST - DANK FREUNDLICHER UNTERSTÜTZUNG VON WEATHER.COM.[CR]ZUSÄTZLICH ZU DEN STÄDTEN KANNST DU NOCH ENTSCHEIDEN, OB DU LIEBER DAS ENGLISCHE ODER DAS METRISCHEM MAßSYTEM ANZEIGEN MÖCHTEST."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "ERGÄNZUNGEN ZU XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "ERGÄNZUNGEN ZU Kodi"
 
 msgctxt "#31389"
 msgid ""
@@ -1805,9 +1805,9 @@ msgstr "ABSPIEL EINSTELLUNGEN"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "BILD KALIBRIERUNG UND AUDIO AUSWAHL.[CR]DAS XBMC STELLT DIE MAXIMALE QUALITÄT FÜR AUDIO UND VIDEO ZUR VERFÜGUNG."
+msgstr "BILD KALIBRIERUNG UND AUDIO AUSWAHL.[CR]DAS Kodi STELLT DIE MAXIMALE QUALITÄT FÜR AUDIO UND VIDEO ZUR VERFÜGUNG."
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1816,8 +1816,8 @@ msgstr "DATEIVERWALTUNG"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "WECHSELDATENTRÄGER MIT GROßER SPEICHERKAPAZITÄT SIND IDEAL ZUM SPEICHERN IHRER SAMMLUNG.[CR]XBMC KANN TAUSENDE DATEIEN AUS UNTERSCHIEDLICHSTEN QUELLEN VERWALTEN."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "WECHSELDATENTRÄGER MIT GROßER SPEICHERKAPAZITÄT SIND IDEAL ZUM SPEICHERN IHRER SAMMLUNG.[CR]Kodi KANN TAUSENDE DATEIEN AUS UNTERSCHIEDLICHSTEN QUELLEN VERWALTEN."
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

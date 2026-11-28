@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -121,7 +121,7 @@
 # Wanilton Campos <>, 2013
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-30 10:56+0000\n"
@@ -148,9 +148,9 @@ msgstr "Il tradizionale Aeon MQ raggiunge la sua quinta edizione. [CR]Riformulat
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "Aeon MQ 5 Skinè un complemento per rendere il tuo XBMC migliore, il suo uso è una questione di scelta personale."
+msgstr "Aeon MQ 5 Skinè un complemento per rendere il tuo Kodi migliore, il suo uso è una questione di scelta personale."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1242,8 +1242,8 @@ msgstr "Questa opzione ricrea i parametri più importanti come colori, definizio
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
-msgstr "VUOI CONOSCERE COME OTTENERE O COME CREARE UN PACCHETTO CASE VISITA IL FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
+msgstr "VUOI CONOSCERE COME OTTENERE O COME CREARE UN PACCHETTO CASE VISITA IL FORUM:[CR]http://forum.Kodi.org/"
 
 msgctxt "#31260"
 msgid "FOLDER CONTAINS:"
@@ -1742,8 +1742,8 @@ msgid ""
 msgstr "AGGIUSTA IL TUO SISTEMA IN MODO DA OTTENERE LA MIGLIORE QUALITA' DELLE FOTO. [CR] COLORE O LA POSIZIONE DEI SOTTOTITOLI"
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC CATALOGA E SUONA LA TUA MUSICA"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi CATALOGA E SUONA LA TUA MUSICA"
 
 msgctxt "#31381"
 msgid ""
@@ -1781,8 +1781,8 @@ msgid ""
 msgstr "SOLE O PIOGGIA? SCEGLI TRE CITTÀ E AVRAI LE LORO PREVISIONI, GRAZIE A WEATHER.COM.[CR]IN AGGIUNTA OLTRE ALLA CITTÀ, POTETE ANCHE SCEGLIERE DA SISTEMA METRICO O IMPERIALE."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "SUPPLEMENTI PER XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "SUPPLEMENTI PER Kodi"
 
 msgctxt "#31389"
 msgid ""
@@ -1796,9 +1796,9 @@ msgstr "IMPOSTAZIONI DI RIPRODUZIONE"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "TARATURA IMMAGINE E SELEZIONE AUDIO. [CR]XBMC GARANTISCE LA MASSIMA QUALITÀ DI AUDIO E VIDEO. "
+msgstr "TARATURA IMMAGINE E SELEZIONE AUDIO. [CR]Kodi GARANTISCE LA MASSIMA QUALITÀ DI AUDIO E VIDEO. "
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1807,8 +1807,8 @@ msgstr "GESTIONE DEI DATI"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "HARD DISK RIMOVIBILI AD ALTA CAPACITÀ SONO L'IDEALE PER LA CONSERVAZIONE DELLE TUE COLLEZIONI. [CR]XBMC PUÒ GESTIRE MIGLIAIA DI FILE DA DIVERSE FONTI. "
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "HARD DISK RIMOVIBILI AD ALTA CAPACITÀ SONO L'IDEALE PER LA CONSERVAZIONE DELLE TUE COLLEZIONI. [CR]Kodi PUÒ GESTIRE MIGLIAIA DI FILE DA DIVERSE FONTI. "
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

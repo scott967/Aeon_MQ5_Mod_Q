@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -145,7 +145,7 @@ msgstr "The traditional Aeon MQ reaches its fifth edition.[CR]Reformulated, very
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
 msgstr "Aeon MQ 5 Skin is a complement to make your Kodi prettier, its use is a matter of personal choice."
 
@@ -1239,7 +1239,7 @@ msgstr "This option recreates only the most important adjustments like colors, p
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
 msgstr "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE FORUM:[CR]http://forum.kodi.tv/"
 
 msgctxt "#31260"
@@ -1739,7 +1739,7 @@ msgid ""
 msgstr "ADJUST YOUR SYSTEM IN ORDER TO GET THE BEST PICTURE QUALITY. [CR] SELECT COLOR OR POSITION OF SUBTITLES."
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
 msgstr "KODI LISTS AND PLAYS YOUR MUSIC"
 
 msgctxt "#31381"
@@ -1778,7 +1778,7 @@ msgid ""
 msgstr "SUNNY OR RAINY? CHOOSE THREE CITIES AND HAVE THEIR LIVE FORECAST, COURTESY OF WEATHER.COM.[CR]IN ADDITION TO THE CITIES, YOU CAN ALSO CHOOSE FROM IMPERIAL OR METRIC SYSTEM."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
 msgstr "SUPPLEMENTS FOR KODI"
 
 msgctxt "#31389"
@@ -1793,7 +1793,7 @@ msgstr "PLAYBACK SETTINGS"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
 msgstr "IMAGE CALIBRATION AND AUDIO SELECTION.[CR]KODI PROVIDES MAXIMUM QUALITY FOR AUDIO AND VIDEO."
 
@@ -1804,7 +1804,7 @@ msgstr "DATA MANAGEMENT"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
 msgstr "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION STORAGE.[CR]KODI CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
 
 msgctxt "#31394"

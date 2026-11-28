@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -121,7 +121,7 @@
 # Wanilton Campos <>, 2012
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-29 18:10+0000\n"
@@ -148,7 +148,7 @@ msgstr ""
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
 msgstr ""
 
@@ -1242,7 +1242,7 @@ msgstr ""
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
 msgstr ""
 
 msgctxt "#31260"
@@ -1742,8 +1742,8 @@ msgid ""
 msgstr ""
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "برنامج XBMC يعرض ويشغل مجموعتك الموسيقية"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "برنامج Kodi يعرض ويشغل مجموعتك الموسيقية"
 
 msgctxt "#31381"
 msgid ""
@@ -1781,14 +1781,14 @@ msgid ""
 msgstr "مشمس أو ممطر، اختر ثلاثة مدن واحصل على توقعات الطقس المباشرة لها، من موقع WEATHER.COM.[CR]، إضافة لذلك يمكنك اختيار النظام المتري أو الامبريال."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "ملاحق لـ XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "ملاحق لـ Kodi"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "احصل على الإضافات وتصرف بها لتحقيق الاستفادة القصوى من XBMC. [CR] الأفلام والموسيقى مواقع المعلومات الخاصة بها والإضافات مع التحديثات التلقائية."
+msgstr "احصل على الإضافات وتصرف بها لتحقيق الاستفادة القصوى من Kodi. [CR] الأفلام والموسيقى مواقع المعلومات الخاصة بها والإضافات مع التحديثات التلقائية."
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1796,9 +1796,9 @@ msgstr "إعدادات التشغيل"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "معايرة الصور واختيار الصوت. [CR] XBMC يوفر الحد الأقصى لجودة الصوت والفيديو. "
+msgstr "معايرة الصور واختيار الصوت. [CR] Kodi يوفر الحد الأقصى لجودة الصوت والفيديو. "
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1807,8 +1807,8 @@ msgstr "إدارة البيانات"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "السعة العالية لمحركات الأقراص الصلبة القابلة للنقل مثالية لمجموعات التخزين. [CR] XBMC يمكن أن يدير آلاف من الملفات في مصادر مختلفة."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "السعة العالية لمحركات الأقراص الصلبة القابلة للنقل مثالية لمجموعات التخزين. [CR] Kodi يمكن أن يدير آلاف من الملفات في مصادر مختلفة."
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

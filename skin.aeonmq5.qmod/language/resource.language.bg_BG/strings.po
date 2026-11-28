@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -118,7 +118,7 @@
 # Wanilton Campos <>, 2012
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-29 18:10+0000\n"
@@ -145,7 +145,7 @@ msgstr ""
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
 msgstr ""
 
@@ -1239,7 +1239,7 @@ msgstr ""
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
 msgstr ""
 
 msgctxt "#31260"
@@ -1739,8 +1739,8 @@ msgid ""
 msgstr ""
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC ИЗБРОЯВА И ИЗПЪЛНЯВА ВАШАТА МУЗИКА"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi ИЗБРОЯВА И ИЗПЪЛНЯВА ВАШАТА МУЗИКА"
 
 msgctxt "#31381"
 msgid ""
@@ -1778,14 +1778,14 @@ msgid ""
 msgstr "СЛЪНЧЕВО ИЛИ ДЪЖДОВНО? ИЗБЕРЕТЕ ТРИ МЕСТОПОЛОЖЕНИЯ И ПОЛУЧАВАЙТЕ ПРОГНОЗАТА ЗА ВРЕМЕТО В РЕЛАНО ВРЕМЕ, БЛАГОДАРЕНИЕ НА WEATHER.COM.[CR]В ДОПЪЛНЕНИЕ КЪМ ГРАДОВЕТЕ, МОЖЕ ДА ИЗБЕРЕТЕ МЕЖДУ ИМПЕРСКА ИЛИ МЕТРИЧНА СИСТЕМА."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "ДОБАВКИ ЗА XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "ДОБАВКИ ЗА Kodi"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "ИНСТАЛИРАЙТЕ И УПРАВЛЯВАЙТЕ ДОБАВКИ ЗА ИСТИНСКОТО XBMC ПРЕЖИВЯВАНЕ.[CR]ФИЛМОВИ И МУЗИКАЛНИ СКРАПЕРИ И ДОБАВКИ С АВТОМАТИЧНИ ОБНОВЛЕНИЯ."
+msgstr "ИНСТАЛИРАЙТЕ И УПРАВЛЯВАЙТЕ ДОБАВКИ ЗА ИСТИНСКОТО Kodi ПРЕЖИВЯВАНЕ.[CR]ФИЛМОВИ И МУЗИКАЛНИ СКРАПЕРИ И ДОБАВКИ С АВТОМАТИЧНИ ОБНОВЛЕНИЯ."
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1793,9 +1793,9 @@ msgstr "НАСТРОЙКИ НА ВЪЗПРОИЗВЕЖДАНЕТО"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "КАЛИБРАЦИЯ НА ИЗОБРАЖЕНИЕТО И АУДИО ИЗБИРАНЕ.[CR]XBMC ПРЕДОСТАВЯ МАКСИМАЛНО ВИСОКО КАЧЕСТВО ЗА АУДИО И ВИДЕО."
+msgstr "КАЛИБРАЦИЯ НА ИЗОБРАЖЕНИЕТО И АУДИО ИЗБИРАНЕ.[CR]Kodi ПРЕДОСТАВЯ МАКСИМАЛНО ВИСОКО КАЧЕСТВО ЗА АУДИО И ВИДЕО."
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1804,8 +1804,8 @@ msgstr "УПРАВЛЕНИЕ НА ДАННИ"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "ВИСОКОКАПАЦИТЕТЕНИТЕ ПРЕНОСИМИ ТВЪРДИ ДИСКОВЕ СА ИДЕАЛНИ ЗА СЪХРАНЕНИЕ НА ДАННИ.[CR]XBMC МОЖЕ ДА УПРАВЛЯВА ХИЛЯДИ ФАЙЛОВЕ ОТ РАЗЛИЧНИ ИЗТОЧНИЦИ."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "ВИСОКОКАПАЦИТЕТЕНИТЕ ПРЕНОСИМИ ТВЪРДИ ДИСКОВЕ СА ИДЕАЛНИ ЗА СЪХРАНЕНИЕ НА ДАННИ.[CR]Kodi МОЖЕ ДА УПРАВЛЯВА ХИЛЯДИ ФАЙЛОВЕ ОТ РАЗЛИЧНИ ИЗТОЧНИЦИ."
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -127,7 +127,7 @@
 # GuiZ <manu140782@gmail.com>, 2013-2014
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-02-04 10:00+0000\n"
@@ -154,9 +154,9 @@ msgstr "Le  traditionnel Aeon MQ atteint sa cinquième édition. [CR]Nouvelle fo
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "Le skin Aeon MQ 5 est un complément pour rendre XBMC encore plus beau. Son utilisation est une question de choix personnel."
+msgstr "Le skin Aeon MQ 5 est un complément pour rendre Kodi encore plus beau. Son utilisation est une question de choix personnel."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1248,8 +1248,8 @@ msgstr "Cette option recrée uniquement les paramètres les plus importants comm
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
-msgstr "VOUS VOULEZ SAVOIR COMMENT OBTENIR OU COMMENT CRÉER UN PACK DE BOITIERS, ALLER SUR LE FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
+msgstr "VOUS VOULEZ SAVOIR COMMENT OBTENIR OU COMMENT CRÉER UN PACK DE BOITIERS, ALLER SUR LE FORUM:[CR]http://forum.Kodi.org/"
 
 msgctxt "#31260"
 msgid "FOLDER CONTAINS:"
@@ -1748,8 +1748,8 @@ msgid ""
 msgstr "AJUSTER VOTRE SYSTEME AFIN D OBTENIR LA MEILLEUR QUALITE D'IMAGE. [CR] SELECTIONNER LA COULEUR ET LA POSITION DES SOUS-TITRES"
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC LISTE ET LIT VOTRE MUSIQUE"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi LISTE ET LIT VOTRE MUSIQUE"
 
 msgctxt "#31381"
 msgid ""
@@ -1787,14 +1787,14 @@ msgid ""
 msgstr "SOLEIL OU PLUIE ? CHOISISSEZ TROIS VILLES ET OBTENEZ DES PRÉVISIONS EN DIRECT, COURTOISIE DE WEATHER.COM.[CR]EN PLUS DES VILLES, VOUS POUVEZ ÉGALEMENT CHOISIR ENTRE LE SYSTÈME MÉTRIQUE OU IMPÉRIAL."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "SUPPLÉMENTS POUR XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "SUPPLÉMENTS POUR Kodi"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "OBTENIR ET GÉRER DES ADD-ONS POUR EN FAIRE PLUS AVEC XBMC.[CR]SCRAPER DE FILMS ET MUSIQUES ET PLUGINS AVEC MISE À JOUR AUTOMATIQUE."
+msgstr "OBTENIR ET GÉRER DES ADD-ONS POUR EN FAIRE PLUS AVEC Kodi.[CR]SCRAPER DE FILMS ET MUSIQUES ET PLUGINS AVEC MISE À JOUR AUTOMATIQUE."
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1802,9 +1802,9 @@ msgstr "RÉGLAGES DE LECTURE"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "CALIBRATION D'IMAGE ET SÉLÈCTION AUDIO.[CR]XBMC FOURNIT LA QUALITÉ AUDIO ET VIDÉO MAXIMUM."
+msgstr "CALIBRATION D'IMAGE ET SÉLÈCTION AUDIO.[CR]Kodi FOURNIT LA QUALITÉ AUDIO ET VIDÉO MAXIMUM."
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1813,8 +1813,8 @@ msgstr "GESTION DE DONNÉES"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "LES DISQUES DUR À HAUTE CAPACITÉ SONT IDÉAL POUR LE STOCKAGE DE BIBLIOTHÈQUE.[CR]XBMC PEUT GÉRER DES MILLIERS DE FICHIERS DE DIFFÉRENTES SOURCES."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "LES DISQUES DUR À HAUTE CAPACITÉ SONT IDÉAL POUR LE STOCKAGE DE BIBLIOTHÈQUE.[CR]Kodi PEUT GÉRER DES MILLIERS DE FICHIERS DE DIFFÉRENTES SOURCES."
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

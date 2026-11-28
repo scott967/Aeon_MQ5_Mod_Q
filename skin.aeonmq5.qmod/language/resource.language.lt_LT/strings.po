@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -116,15 +116,15 @@
 # Translators:
 # Artūras Griškonis <ArtX38@gmail.com>, 2012-2013
 # ArtX38 <Artūras Griškonis>, 2012
-# ArtX38 <xbmc.lt@gmail.com>, 2012
+# ArtX38 <Kodi.lt@gmail.com>, 2012
 # Zapata11 <raimondas.duzinskas@gmail.com>, 2013-2014
 # Wanilton Campos, 2012
 # Wanilton Campos <>, 2012
-# xbmc.lt <xbmc.lt@gmail.com>, 2012
+# Kodi.lt <Kodi.lt@gmail.com>, 2012
 # Zapata11 <raimondas.duzinskas@gmail.com>, 2013
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-30 16:17+0000\n"
@@ -151,7 +151,7 @@ msgstr ""
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
 msgstr ""
 
@@ -1245,7 +1245,7 @@ msgstr ""
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
 msgstr ""
 
 msgctxt "#31260"
@@ -1745,8 +1745,8 @@ msgid ""
 msgstr "PRITAIKYKITE SAVO SISTEMĄ, KAD GAUTUMĖTE GERIAUSIĄ VAIZDO KOKYBĘ. [CR] PASIRINKITE SUBTITRŲ SPALVĄ AR VIETĄ."
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC ATVAIZDUOJA IR ATKURIA JŪSŲ MUZIKĄ"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi ATVAIZDUOJA IR ATKURIA JŪSŲ MUZIKĄ"
 
 msgctxt "#31381"
 msgid ""
@@ -1784,14 +1784,14 @@ msgid ""
 msgstr "SAULĖTA AR LIETINGA? PASIRINKITE TRIS MIESTUS IR GAUKITE ORŲ PROGNOZĘ, PATEIKTĄ IŠ WEATHER.COM.[CR]PAPILDOMAI GALITE PASIRINKTI IMPERINĘ AR METRINĘ MATŲ SISTEMĄ."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "PRIEDAI XBMC GROTUVUI"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "PRIEDAI Kodi GROTUVUI"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "GAUKITE IR VALDYKITE PRIEDUS MAKSIMALIAM XBMC IŠNAUDOJIMAUI.[CR]AUTOMATIŠKAI ATNAUJINAMI FILMŲ IR MUZIKOS SCRAPER'IAI IR ĮSKIEPIAI."
+msgstr "GAUKITE IR VALDYKITE PRIEDUS MAKSIMALIAM Kodi IŠNAUDOJIMAUI.[CR]AUTOMATIŠKAI ATNAUJINAMI FILMŲ IR MUZIKOS SCRAPER'IAI IR ĮSKIEPIAI."
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1799,9 +1799,9 @@ msgstr "ATKŪRIMO NUSTATYMAI"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "VAIZDO KALIBRAVIMAS IR GARSO PASIRINKIMAS.[CR]XBMC PATEIKIA MAKSIMALIOS KOKYBĖS GARSĄ IR VAIZDĄ."
+msgstr "VAIZDO KALIBRAVIMAS IR GARSO PASIRINKIMAS.[CR]Kodi PATEIKIA MAKSIMALIOS KOKYBĖS GARSĄ IR VAIZDĄ."
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1810,8 +1810,8 @@ msgstr "DUOMENŲ TVARKYMAS"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "DIDELĖS TALPOS IŠORINIAI KIETIEJI DISKAI IDELIAI TINKA KOLEKCIJOS SAUGOJIMUI.[CR]XBMC GALI VALDYTI TŪKSTANČIUS FAILŲ IŠ SKIRTINGŲ ŠALTINIŲ."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "DIDELĖS TALPOS IŠORINIAI KIETIEJI DISKAI IDELIAI TINKA KOLEKCIJOS SAUGOJIMUI.[CR]Kodi GALI VALDYTI TŪKSTANČIUS FAILŲ IŠ SKIRTINGŲ ŠALTINIŲ."
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

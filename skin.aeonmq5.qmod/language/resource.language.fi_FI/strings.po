@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -118,7 +118,7 @@
 # hatiac <matias.gronvall@gmail.com>, 2013
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-29 18:10+0000\n"
@@ -145,9 +145,9 @@ msgstr "Perinteinen Aeon MQ on saavuttanut viidennen versionsa.[CR]Uudelleen suu
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "Aeon MQ 5 luo XBMC:stä entistäkin näyttävämmän. Sen käyttö on henkilökohtainen valinta."
+msgstr "Aeon MQ 5 luo Kodi:stä entistäkin näyttävämmän. Sen käyttö on henkilökohtainen valinta."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1239,7 +1239,7 @@ msgstr "Tämä valinta luo uudelleen tärkeimmät säädöt, kuten värit ja pan
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
 msgstr ""
 
 msgctxt "#31260"
@@ -1739,8 +1739,8 @@ msgid ""
 msgstr "MÄÄRITTELE JÄRJESTELMÄSI SAADAKSESI PARHAAN KUVANLAADUN.[CR] VALITSE TEKSTITYSTEN VÄRI TAI SIJAINTI."
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC LISTAA JA TOISTAA MUSIIKKISI"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi LISTAA JA TOISTAA MUSIIKKISI"
 
 msgctxt "#31381"
 msgid ""
@@ -1778,14 +1778,14 @@ msgid ""
 msgstr "SATAAKO VAI PAISTAAKO? VALITSE KOLME KAUPUNKIA, JA SAAT REAALIAIKAISET SÄÄTIEDOT WEATHER.COM:STA.[CR]LISÄKSI VOIT VALITA JOKO BRITTI- TAI METRIJÄRJESTELMÄN."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "XBMC:N TÄYDENTÄMINEN"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "Kodi:N TÄYDENTÄMINEN"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "HAE JA HALLITSE LISÄOSIA SAADAKSESI KAIKEN IRTI XBMC:STÄ.[CR]ELOKUVIEN JA MUSIIKIN TIEDONHAKIJAT, SEKÄ AUTOMAATTISESTI PÄIVITTYVÄT LIITÄNNÄISET."
+msgstr "HAE JA HALLITSE LISÄOSIA SAADAKSESI KAIKEN IRTI Kodi:STÄ.[CR]ELOKUVIEN JA MUSIIKIN TIEDONHAKIJAT, SEKÄ AUTOMAATTISESTI PÄIVITTYVÄT LIITÄNNÄISET."
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1793,9 +1793,9 @@ msgstr "TOISTOASETUKSET"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "KUVAN KALIBROINTI JA ÄÄNEN VALINTA.[CR]XBMC TARJOAA TÄYDELLISEN ÄÄNEN- JA KUVANLAADUN."
+msgstr "KUVAN KALIBROINTI JA ÄÄNEN VALINTA.[CR]Kodi TARJOAA TÄYDELLISEN ÄÄNEN- JA KUVANLAADUN."
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1804,8 +1804,8 @@ msgstr "TIEDONHALLINTA"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "SUUREN KAPASITEETIN OMAAVAT ULKOISET KIINTOLEVYT OVAT TÄYDELLISIÄ KOHTEITA KOKOELMIEN SÄILYTTÄMISEEN.[CR]XBMC KYKENEE HALLITSEMAAN TUHANSIA TIEDOSTOJA ERI LÄHTEISTÄ."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "SUUREN KAPASITEETIN OMAAVAT ULKOISET KIINTOLEVYT OVAT TÄYDELLISIÄ KOHTEITA KOKOELMIEN SÄILYTTÄMISEEN.[CR]Kodi KYKENEE HALLITSEMAAN TUHANSIA TIEDOSTOJA ERI LÄHTEISTÄ."
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

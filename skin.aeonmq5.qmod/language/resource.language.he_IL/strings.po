@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -10,7 +10,7 @@
 # yakirp88 <yakirp88@gmail.com>, 2013
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2017-10-09 17:59+0300\n"
@@ -32,8 +32,8 @@ msgid "The traditional Aeon MQ reaches its fifth edition.[CR]Reformulated, very 
 msgstr "המעטפת Aeon MQ המסורתית מגיעה אל גרסתה החמישית.[CR]נכתבה מחדש, פשוטה לשימוש, עם קוד חדש אשר מעניק מעטפת קלה וחזקה.[CR]ה-Aeon MQ 5 משלבת תכונות חדשות כמו החלף שלוקח את את ההתאמה אישית לתפריט הראשי למקומות שלא נראו עוד בעבר.[CR]Aeon MQ 5, עוד לא ראית מעטפת כל כך טובה כמו זו."
 
 msgctxt "Addon Disclaimer"
-msgid "Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a matter of personal choice."
-msgstr "הסקין Aeon MQ5 נועד כדי להפוך את XBMC ליפה יותר, השימוש בו נובע מבחירה אישית."
+msgid "Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a matter of personal choice."
+msgstr "הסקין Aeon MQ5 נועד כדי להפוך את Kodi ליפה יותר, השימוש בו נובע מבחירה אישית."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1075,8 +1075,8 @@ msgid "This option recreates only the most important adjustments like colors, pa
 msgstr "אפשרות זו יוצרת מחדש רק את ההתאמות החשובות ביותר, כגון צבעים, הגדרות לוח ...[CR]מומלץ להשתמש כאשר יש תפריט לא פונקציונלי.[CR]בעת שימוש באפשרות זו, ייתכן שיהיה צורך בהתאמות מסוימות."
 
 msgctxt "#31259"
-msgid "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE FORUM:[CR]http://forum.xbmc.org/"
-msgstr "רוצה לדעת איך להשיג או ליצור חבילת אריזות, בקר את הפורום:[CR]http://forum.xbmc.org/"
+msgid "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE FORUM:[CR]http://forum.Kodi.org/"
+msgstr "רוצה לדעת איך להשיג או ליצור חבילת אריזות, בקר את הפורום:[CR]http://forum.Kodi.org/"
 
 msgctxt "#31260"
 msgid "FOLDER CONTAINS:"
@@ -1559,7 +1559,7 @@ msgid "ADJUST YOUR SYSTEM IN ORDER TO GET THE BEST PICTURE QUALITY. [CR] SELECT 
 msgstr "התאם את המערכת שלך כדי לקבל את התמונה הטובה ביותר.[CR]בחר את צבע או מיקום הכתוביות."
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
 msgstr "קודי יארגן ברשימות וינגן את המוזיקה שלך"
 
 msgctxt "#31381"
@@ -1591,7 +1591,7 @@ msgid "SUNNY OR RAINY? CHOOSE THREE CITIES AND HAVE THEIR LIVE FORECAST, COURTES
 msgstr "שמשי או גשום? בחר 3 ערים וקבל את תחזיות מזג האויר שלהן, באדיבותWEATHER.COM.[CR]בנוסף לערים, יש לך אפשרות לבחור בין מערכת מטרית לבין אימפריאלית."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
 msgstr "תוספות עבור קודי"
 
 msgctxt "#31389"
@@ -1603,7 +1603,7 @@ msgid "PLAYBACK SETTINGS"
 msgstr "הגדרות ניגון"
 
 msgctxt "#31391"
-msgid "IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR AUDIO AND VIDEO."
+msgid "IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR AUDIO AND VIDEO."
 msgstr "כיול תמונה ובחירת יציאת אודיו.[CR]קודי מפיק את המקסימום מאיכות האודיו והוידאו."
 
 msgctxt "#31392"
@@ -1611,7 +1611,7 @@ msgid "DATA MANAGEMENT"
 msgstr "ניהול נתונים"
 
 msgctxt "#31393"
-msgid "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgid "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
 msgstr "תקליטורים קשיחים נשלפים עם קיבולת גבוהה אידאלים עבור אחסון אוסף.[CR]קודי יכול לנהל אלפי קבצים במיקומים שונים."
 
 msgctxt "#31394"

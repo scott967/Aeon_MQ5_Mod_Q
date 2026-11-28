@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -122,7 +122,7 @@
 # Skank <Stijn.moke@pandora.be>, 2013
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-29 19:21+0000\n"
@@ -149,9 +149,9 @@ msgstr "De traditionele Aeon MQ bereikt zijn vijfde editie.[CR]Hergeformuleerd, 
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "Aeon MQ 5 Skin is een aanvulling om XBMC mooier te laten zijn, het gebruik ervan is een kwestie van persoonlijke keuze."
+msgstr "Aeon MQ 5 Skin is een aanvulling om Kodi mooier te laten zijn, het gebruik ervan is een kwestie van persoonlijke keuze."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1243,8 +1243,8 @@ msgstr "Deze optie reconstrueert alleen de belangrijkste aanpassingen zoals kleu
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
-msgstr "WILT U WETEN HOE UW EIGEN MEDIA HOESJES TE MAKEN OF TE VERKRIJGEN, BEZOEK HET FORUM:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
+msgstr "WILT U WETEN HOE UW EIGEN MEDIA HOESJES TE MAKEN OF TE VERKRIJGEN, BEZOEK HET FORUM:[CR]http://forum.Kodi.org/"
 
 msgctxt "#31260"
 msgid "FOLDER CONTAINS:"
@@ -1743,8 +1743,8 @@ msgid ""
 msgstr "PAS HET SYSTEEM AAN OM DE BESTE BEELD KWALITEIT TE KRIJGEN. [CR] SELECTEER KLEUR OF DE POSITIE VAN DE ONDERTITELING."
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "XBMC TOONT EN SPEELT UW MUZIEK"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "Kodi TOONT EN SPEELT UW MUZIEK"
 
 msgctxt "#31381"
 msgid ""
@@ -1782,14 +1782,14 @@ msgid ""
 msgstr "ZONNIG OF REGENACHTIG? KIES DRIE STEDEN OM DE WEERSVERWACHTING VAN WEATHER.COM TE ONTVANGEN.[CR]NAAST DE DRIE STEDEN KUNT U OOK KIEZEN VOOR HET IMPERIALE OF METRIEKE STELSEL."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "TOEVOEGINGEN VOOR XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "TOEVOEGINGEN VOOR Kodi"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "DOWNLOAD EN MANAGE ADD-ONS OM HET MEEST UIT XBMC TE HALEN.[CR]SCRAPERS VOOR FILM EN MUZIEK EN PLUGINS MET AUTOMATISCHE UPDATES."
+msgstr "DOWNLOAD EN MANAGE ADD-ONS OM HET MEEST UIT Kodi TE HALEN.[CR]SCRAPERS VOOR FILM EN MUZIEK EN PLUGINS MET AUTOMATISCHE UPDATES."
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1797,9 +1797,9 @@ msgstr "AFSPEELINSTELLINGEN"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "BEELDKALIBRATIE EN SELECTIE VOOR AUDIO.[CR]XBMC BIEDT MAXIMALE KWALITEIT VOOR AUDIO EN VIDEO."
+msgstr "BEELDKALIBRATIE EN SELECTIE VOOR AUDIO.[CR]Kodi BIEDT MAXIMALE KWALITEIT VOOR AUDIO EN VIDEO."
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1808,8 +1808,8 @@ msgstr "DATA MANAGEMENT"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "VERWIJDERBARE HARDE SCHIJVEN VAN HOGE CAPACITEIT ZIJN IDEAAL VOOR HET BEWAREN VAN UW BIBLIOTHEEK.[CR]XBMC KAN DUIZENDEN BESTANDEN OP VERSCHILLENDE BRONNEN MANAGEN"
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "VERWIJDERBARE HARDE SCHIJVEN VAN HOGE CAPACITEIT ZIJN IDEAAL VOOR HET BEWAREN VAN UW BIBLIOTHEEK.[CR]Kodi KAN DUIZENDEN BESTANDEN OP VERSCHILLENDE BRONNEN MANAGEN"
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"

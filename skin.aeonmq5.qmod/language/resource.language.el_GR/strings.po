@@ -1,4 +1,4 @@
-# XBMC Media Center language file
+# Kodi Media Center language file
 # Addon Name: Aeon MQ 5
 # Addon id: skin.aeonmq.5
 # Addon version: 0.0.8
@@ -118,7 +118,7 @@
 # CutSickAss <cutsickass@yahoo.com>, 2013-2014
 msgid ""
 msgstr ""
-"Project-Id-Version: XBMC Skin Aeon MQ 5\n"
+"Project-Id-Version: Kodi Skin Aeon MQ 5\n"
 "Report-Msgid-Bugs-To: aeonmq@gmail.com\n"
 "POT-Creation-Date: 2012-06-22 19:08+0000\n"
 "PO-Revision-Date: 2014-01-29 19:28+0000\n"
@@ -145,9 +145,9 @@ msgstr "Το κλασικό Aeon MQ έφτασε στην πέμπτη έκδο�
 
 msgctxt "Addon Disclaimer"
 msgid ""
-"Aeon MQ 5 Skin is a complement to let your XBMC prettier, its use is a "
+"Aeon MQ 5 Skin is a complement to let your Kodi prettier, its use is a "
 "matter of personal choice."
-msgstr "Το κέλυφος Aeon MQ 5 είναι ένα συμπλήρωμα για να ομορφύνει το XBMC σας, η χρήση του είναι ζήτημα προσωπικής επιλογής."
+msgstr "Το κέλυφος Aeon MQ 5 είναι ένα συμπλήρωμα για να ομορφύνει το Kodi σας, η χρήση του είναι ζήτημα προσωπικής επιλογής."
 
 msgctxt "#31000"
 msgid "Aeon MQ 5"
@@ -1239,8 +1239,8 @@ msgstr "Αυτή η επιλογή δημιουργεί εκ νέου τις π�
 msgctxt "#31259"
 msgid ""
 "WANT TO KNOW HOW TO OBTAIN OR HOW TO CREATE A PACKAGE OF CASES VISIT THE "
-"FORUM:[CR]http://forum.xbmc.org/"
-msgstr "ΓΙΑ ΝΑ ΜΑΘΕΤΕ ΠΩΣ ΝΑ ΚΑΤΕΒΑΣΕΤΕ 'Η ΝΑ ΔΗΜΙΟΥΡΓΗΣΕΤΕ ΘΗΚΕΣ, ΠΗΓΑΙΝΕΤΕ ΣΤΟ ΦΟΡΟΥΜ:[CR]http://forum.xbmc.org/"
+"FORUM:[CR]http://forum.Kodi.org/"
+msgstr "ΓΙΑ ΝΑ ΜΑΘΕΤΕ ΠΩΣ ΝΑ ΚΑΤΕΒΑΣΕΤΕ 'Η ΝΑ ΔΗΜΙΟΥΡΓΗΣΕΤΕ ΘΗΚΕΣ, ΠΗΓΑΙΝΕΤΕ ΣΤΟ ΦΟΡΟΥΜ:[CR]http://forum.Kodi.org/"
 
 msgctxt "#31260"
 msgid "FOLDER CONTAINS:"
@@ -1739,8 +1739,8 @@ msgid ""
 msgstr "ΡΥΘΜΙΣΤΕ ΤΟ ΣΥΣΤΗΜΑ ΣΑΣ ΠΡΟΚΕΙΜΕΝΟΥ ΝΑ ΕΧΕΤΕ ΤΗΝ ΚΑΛΥΤΕΡΗ ΔΥΝΑΤΗ ΠΟΙΟΤΗΤΑ ΕΙΚΟΝΑΣ.[CR]ΕΠΙΛΕΞΤΕ ΤΟ ΧΡΩΜΑ 'Η ΤΗ ΘΕΣΗ ΤΩΝ ΥΠΟΤΙΤΛΩΝ."
 
 msgctxt "#31380"
-msgid "XBMC LISTS AND PLAYS YOUR MUSIC"
-msgstr "ΤΟ XBMC ΚΑΤΑΓΡΑΦΕΙ ΚΑΙ ΑΝΑΠΑΡΑΓΕΙ ΤΗ ΜΟΥΣΙΚΗ ΣΑΣ"
+msgid "Kodi LISTS AND PLAYS YOUR MUSIC"
+msgstr "ΤΟ Kodi ΚΑΤΑΓΡΑΦΕΙ ΚΑΙ ΑΝΑΠΑΡΑΓΕΙ ΤΗ ΜΟΥΣΙΚΗ ΣΑΣ"
 
 msgctxt "#31381"
 msgid ""
@@ -1778,14 +1778,14 @@ msgid ""
 msgstr "ΗΛΙΟΦΑΝΕΙΑ 'Η ΒΡΟΧΗ; ΕΠΙΛΕΞΤΕ ΤΡΕΙΣ ΠΟΛΕΙΣ ΓΙΑ ΖΩΝΤΑΝΗ ΠΡΟΒΛΕΨΗ ΚΑΙΡΟΥ, ΜΙΑ ΠΡΟΣΦΟΡΑ ΤΟΥ WEATHER.COM.[CR]ΕΠΙΠΡΟΣΘΕΤΑ ΜΠΟΡΕΙΤΕ ΝΑ ΕΠΙΛΕΞΤΕ ΜΕΤΑΞΥ ΤΟΥ IMPERIAL 'Η ΤΟΥ ΜΕΤΡΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ."
 
 msgctxt "#31388"
-msgid "SUPPLEMENTS FOR XBMC"
-msgstr "ΣΥΜΠΛΗΡΩΜΑΤΑ ΓΙΑ ΤΟ XBMC"
+msgid "SUPPLEMENTS FOR Kodi"
+msgstr "ΣΥΜΠΛΗΡΩΜΑΤΑ ΓΙΑ ΤΟ Kodi"
 
 msgctxt "#31389"
 msgid ""
 "GET AND MANAGE ADD-ONS TO MAKE THE MOST OUT OF XMBC.[CR]FILM AND MUSIC "
 "SCRAPERS AND PLUGINS WITH AUTOMATIC UPDATES."
-msgstr "ΚΑΤΕΒΑΣΤΕ ΚΑΙ ΔΙΑΧΕΙΡΙΣΤΕΙΤΕ ΠΡΟΣΘΕΤΑ ΓΙΑ ΝΑ ΑΞΙΟΠΟΙΗΣΕΤΕ ΣΤΟ ΕΠΑΚΡΟ ΤΟ XBMC.[CR]ΚΙΝΗΜΑΤΟΓΡΑΦΙΚΑ ΚΑΙ ΜΟΥΣΙΚΑ SCRAPER ΚΑΙ PLUGIN ΜΕ ΑΥΤΟΜΑΤΕΣ ΕΝΗΜΕΡΩΣΕΙΣ."
+msgstr "ΚΑΤΕΒΑΣΤΕ ΚΑΙ ΔΙΑΧΕΙΡΙΣΤΕΙΤΕ ΠΡΟΣΘΕΤΑ ΓΙΑ ΝΑ ΑΞΙΟΠΟΙΗΣΕΤΕ ΣΤΟ ΕΠΑΚΡΟ ΤΟ Kodi.[CR]ΚΙΝΗΜΑΤΟΓΡΑΦΙΚΑ ΚΑΙ ΜΟΥΣΙΚΑ SCRAPER ΚΑΙ PLUGIN ΜΕ ΑΥΤΟΜΑΤΕΣ ΕΝΗΜΕΡΩΣΕΙΣ."
 
 msgctxt "#31390"
 msgid "PLAYBACK SETTINGS"
@@ -1793,9 +1793,9 @@ msgstr "ΡΥΘΜΙΣΕΙΣ ΑΝΑΠΑΡΑΓΩΓΗΣ"
 
 msgctxt "#31391"
 msgid ""
-"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]XBMC PROVIDES MAXIMUM QUALITY FOR "
+"IMAGE CALIBRATION AND AUDIO SELECTION.[CR]Kodi PROVIDES MAXIMUM QUALITY FOR "
 "AUDIO AND VIDEO."
-msgstr "ΒΑΘΜΟΝΟΜΗΣΗ ΕΙΚΟΝΑΣ ΚΑΙ ΕΠΙΛΟΓΕΣ ΗΧΟΥ.[CR]ΤΟ XBMC ΠΑΡΕΧΕΙ ΜΕΓΙΣΤΗ ΠΟΙΟΤΗΤΑ ΓΙΑ ΕΙΚΟΝΑ ΚΑΙ ΗΧΟ."
+msgstr "ΒΑΘΜΟΝΟΜΗΣΗ ΕΙΚΟΝΑΣ ΚΑΙ ΕΠΙΛΟΓΕΣ ΗΧΟΥ.[CR]ΤΟ Kodi ΠΑΡΕΧΕΙ ΜΕΓΙΣΤΗ ΠΟΙΟΤΗΤΑ ΓΙΑ ΕΙΚΟΝΑ ΚΑΙ ΗΧΟ."
 
 msgctxt "#31392"
 msgid "DATA MANAGEMENT"
@@ -1804,8 +1804,8 @@ msgstr "ΔΙΑΧΕΙΡΙΣΗ ΔΕΔΟΜΕΝΩΝ"
 msgctxt "#31393"
 msgid ""
 "HIGH CAPACITY REMOVABLE HARD DRIVES ARE IDEAL FOR COLLECTION "
-"STORAGE.[CR]XBMC CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
-msgstr "ΑΦΑΙΡΟΥΜΕΝΑ ΜΕΣΑ ΑΠΟΘΗΚΕΥΣΗΣ ΥΨΗΛΗΣ ΧΩΡΗΤΙΚΟΤΗΤΑΣ ΕΙΝΑΙ ΙΔΑΝΙΚΑ ΓΙΑ ΑΠΟΘΗΚΕΥΣΗ ΣΥΛΛΟΓΩΝ.[CR]ΤΟ XBMC ΜΠΟΡΕΙ ΝΑ ΔΙΑΧΕΙΡΙΣΤΕΙ ΧΙΛΙΑΔΕΣ ΑΡΧΕΙΑ ΑΠΟ ΔΙΑΦΟΡΕΤΙΚΕΣ ΠΗΓΕΣ."
+"STORAGE.[CR]Kodi CAN MANAGE THOUSANDS OF FILES IN DIFFERENT SOURCES."
+msgstr "ΑΦΑΙΡΟΥΜΕΝΑ ΜΕΣΑ ΑΠΟΘΗΚΕΥΣΗΣ ΥΨΗΛΗΣ ΧΩΡΗΤΙΚΟΤΗΤΑΣ ΕΙΝΑΙ ΙΔΑΝΙΚΑ ΓΙΑ ΑΠΟΘΗΚΕΥΣΗ ΣΥΛΛΟΓΩΝ.[CR]ΤΟ Kodi ΜΠΟΡΕΙ ΝΑ ΔΙΑΧΕΙΡΙΣΤΕΙ ΧΙΛΙΑΔΕΣ ΑΡΧΕΙΑ ΑΠΟ ΔΙΑΦΟΡΕΤΙΚΕΣ ΠΗΓΕΣ."
 
 msgctxt "#31394"
 msgid "YOUR FAMILY MEMBERS WILL LOVE IT"
