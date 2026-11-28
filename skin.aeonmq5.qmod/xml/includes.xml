@@ -24,8 +24,8 @@
 	<include file="IncludesSelectDialog.xml" />
 	<include file="IncludesControllerDialog.xml" />
 	<include file="IncludesVideoVersion.xml" />
-	<include file="IncludesConstants_16-10.xml" condition="String.IsEqual(Skin.AspectRatio,16:10)"></include>
-	<include file="IncludesConstants_16-9.xml" condition="!String.IsEqual(Skin.AspectRatio,16:10)"></include>
+	<include file="IncludesConstants_16-10.xml" condition="String.IsEqual(Skin.AspectRatio,1.60)"></include>
+	<include file="IncludesConstants_16-9.xml" condition="!String.IsEqual(Skin.AspectRatio,1.60)"></include>
 	<include file="IncludesExtraFanart.xml" />
 	<include file="IncludesMaps.xml" />
 	<include file="ViewsWide_51.xml" />
