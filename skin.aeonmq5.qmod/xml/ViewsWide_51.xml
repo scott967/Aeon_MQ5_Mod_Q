@@ -1226,7 +1226,7 @@
 							<aligny>center</aligny>
 							<include>detailcolorfocus</include>
 							<label>$INFO[ListItem.Year]</label>
-							<animation effect="slide" start="0,0" end="0,12" time="0" condition="Container.Content(episodes) | Container.Content(seasons) | Container.Content(mixed) | Container.Content(movies) | Container.Content(tvshows) | Container.Content(musicvideos) | String.IsEqual(ListItem.DBType,musicvideo)">Conditional</animation>
+							<animation effect="slide" start="0,0" end="0,12" time="0" condition="Container.Content(episodes) | Container.Content(seasons) | Container.Content(mixed) | Container.Content(movies) | Container.Content(tvshows) | Container.Content(musicvideos) | Container.Content(videos) | String.IsEqual(ListItem.DBType,musicvideo)">Conditional</animation>
 							<visible>String.IsEqual(Skin.Font,Massive) + ![Container.Content(sets)]</visible>
 						</control>
 						<control type="label">
