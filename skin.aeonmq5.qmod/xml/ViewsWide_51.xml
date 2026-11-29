@@ -1430,7 +1430,7 @@
 							<aligny>center</aligny>
 							<include>detailcolorfocus</include>
 							<label>$INFO[ListItem.Duration]</label>
-							<visible>String.IsEqual(ListItem.DBType,musicvideo)</visible>
+							<visible>String.IsEqual(ListItem.DBType,musicvideo) | [String.IsEqual(ListItem.DBType,video) + String.IsEmpty(ListItem.Year)]</visible>
 						</control>
 						<control type="image">
 							<left>788</left>
