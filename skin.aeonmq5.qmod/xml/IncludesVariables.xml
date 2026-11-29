@@ -5952,7 +5952,7 @@
 		Container.Content(countries) | Container.Content(tags) | Container.Content(videoversions) | 
 		Container.Content(games) | Container.Content(favourites)
 	</expression>
-	<expression name="ViewsWideAddonsFull">Container.Content(addons) + [[!Skin.HasSetting(slimwidemusic) + Window.IsVisible(music)] | [!Skin.HasSetting(slimwidevideo) + Window.IsVisible(videos)]]</expression>
+	<expression name="ViewsWideAddonsFull">Container.Content(addons) + [[!Skin.HasSetting(slimwidemusic) + Window.IsVisible(music)] | [!Skin.HasSetting(slimwidevideo) + Window.IsVisible(videos)] | Window.IsVisible(programs)]</expression>
 	<expression name="ViewsWideAddonsSlim">Container.Content(addons) + [[Skin.HasSetting(slimwidemusic) + Window.IsVisible(music)] | [Skin.HasSetting(slimwidevideo) + Window.IsVisible(videos)] | Window.IsVisible(games)]</expression>
 	<expression name="ViewsWideMusicFull">!Skin.HasSetting(slimwidemusic) + Window.IsActive(music) + [Container.Content(albums) | Container.Content(songs) | Container.Content(musicvideos)  | Container.Content(mixed)]</expression>
 	<expression name="ViewsWideMusicSlim">[[Skin.HasSetting(slimwidemusic) + Window.IsActive(music)] | Window.IsActive(musicplaylist)] + [Container.Content(albums) | Container.Content(songs) | Container.Content(musicvideos) | Container.Content(mixed)]</expression>
