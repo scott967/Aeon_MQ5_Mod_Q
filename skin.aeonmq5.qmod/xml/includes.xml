@@ -1727,7 +1727,7 @@
 		<control type="label">
 			<left>60</left>
 			<top>-6</top>
-			<width>555</width>
+			<width>755</width>
 			<height>38</height>
 			<font>Font_17A</font>
 			<aligny>center</aligny>
@@ -1741,7 +1741,7 @@
 			<left>60</left>
 			<top>0</top>
 			<height>38</height>
-			<width>555</width>
+			<width>755</width>
 			<visible>Skin.HasSetting(Use_lang_flags)</visible>
 			<control type="image">
 				<left>0</left>
@@ -1830,7 +1830,7 @@
 		<control type="label">
 			<left>60</left>
 			<top>39</top>
-			<width>555</width>
+			<width>755</width>
 			<height>38</height>
 			<font>Font_17A</font>
 			<aligny>center</aligny>
@@ -1845,7 +1845,7 @@
 			<left>60</left>
 			<top>45</top>
 			<height>38</height>
-			<width>555</width>
+			<width>755</width>
 			<animation effect="slide" end="0,-42" time="0" tween="sine" easing="out" condition="String.IsEmpty(ListItem.Property(SubtitleLanguage.1))">Conditional</animation>
 			<visible>Skin.HasSetting(Use_lang_flags)</visible>
 			<control type="image">
